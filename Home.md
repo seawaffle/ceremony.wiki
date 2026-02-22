@@ -10,8 +10,10 @@ ceremony is based around the ideas of making the most of one sample to make chop
 ceremony is keyboard based. on most screens, you'll notice a cursor (denoted by the background and foreground colors reversing). the cursor can be controlled by arrow keys. generally, you will use the arrow keys to move to a parameter you want to edit, then you'll use ctrl+arrow keys to modify that parameter (option+arrow keys on mac). up/down are generally coarse adjustments, left/right are fine adjustments.
 
 some other keypresses:
+- 1-8: switch tracks
 - Q/W/E/R: on the track screen, these keys will assign the appropriate modulator to a parameter
 - shift+arrow keys: when a parameter is being modulated, these keys will modify the modulator depth, functioning similarly to how the parameter adjustment keys work.
+- S: solo current track
 - M: move to and from the modulator screen
 - P: move to and from the project screen
 - X: move to and from the mixer screen
@@ -19,6 +21,9 @@ some other keypresses:
 - ctrl+S: save a ceremony project file
 - F1-F12: load a scene
 - shift+F1-F12: save current settings to a scene
+- =: record outgoing audio
+- enter: randomize segment for current track
+- shift+enter: randomize segments for all tracks
 - Esc: exit the application
 
 ## screens
