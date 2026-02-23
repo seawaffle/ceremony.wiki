@@ -19,8 +19,8 @@ some other keypresses:
 - X: move to and from the mixer screen
 - ctrl+O: open a file browser to load a wav file
 - ctrl+S: save a ceremony project file
-- F1-F12: load a scene
-- shift+F1-F12: save current settings to a scene
+- F1-F12: load a [scene](Scenes)
+- shift+F1-F12: save current settings to a [scene](Scenes)
 - =: record outgoing audio
 - enter: randomize segment for current track
 - shift+enter: randomize segments for all tracks
